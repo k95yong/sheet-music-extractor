@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# 추출 결과물
+*.pdf
+*_frames/
+
+# 임시 다운로드
+*.mp4
+*.webm
+*.m4a
